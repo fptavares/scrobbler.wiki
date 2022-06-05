@@ -14,7 +14,7 @@ Once you have identified where the server will run, there are two options to run
 
 There's already [an image available on Docker Hub](https://hub.docker.com/r/ftavares/scrobbler-bluos-monitor) for the BluOS monitoring server, so all you need to do is run it:
 ```
-$ docker run -dp 8080:8080 ftavares/scrobbler-bluos-monitor
+docker run -dp 8080:8080 ftavares/scrobbler-bluos-monitor
 ```
 
 This requires Docker to be installed in the machine. Find more information in: https://docs.docker.com/get-started/.
@@ -25,17 +25,17 @@ Some NAS already include official support for running Docker containers, like Sy
 
 Download the source from GitHub, or clone the repo using git:
 ```
-$ git clone https://github.com/fptavares/scrobbler.git
+git clone https://github.com/fptavares/scrobbler.git
 ```
 
 Change to the BluOS server directory:
 ```
-$ cd scrobbler/pkgs/bluos_monitor_server
+cd scrobbler/pkgs/bluos_monitor_server
 ```
 
 Then, run the server:
 ```
-$ dart bin/server.dart
+dart bin/server.dart
 ```
 
 This method requires that you have the Dart SDK installed: https://dart.dev/get-dart.
