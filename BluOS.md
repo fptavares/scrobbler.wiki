@@ -19,7 +19,7 @@ docker run -dp 8080:8080 ftavares/scrobbler-bluos-monitor
 
 This requires Docker to be installed in the machine. Find more information in: https://docs.docker.com/get-started/.
 
-Some NAS already include official support for running Docker containers, like Synology and Qnap.
+Some NAS already include official support for running Docker containers, like some models from Synology and Qnap.
 
 ## From the source
 
